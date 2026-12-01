@@ -21,6 +21,18 @@ The repository is structured into three folders according to problem difficulty 
 
 ---
 
+## Run the Java solutions locally
+
+Install a JDK and make sure `java` and `javac` are on your PATH. From the repository root, run the following in PowerShell.
+
+```powershell
+.\test-solutions.ps1
+```
+
+To check a single solution, pass its serial number from the table. For example, `.\test-solutions.ps1 -Problem 12` runs Reverse Integer.
+
+The runner compiles each solution separately, checks examples and edge cases, and prints a result for each problem. Each Java file keeps the class and method names expected by LeetCode.
+
 ## 📋 Problem Master Table
 
 | S.No | LeetCode # | Problem Name | Difficulty | Unit | Status | Solution Link |
